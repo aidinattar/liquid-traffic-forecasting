@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+
+# raw traces and everything derived from them: regenerate with scripts/run_tti_scan.py
+data/
+outputs/
+
+# large intermediate scan products (the small frozen artefacts in reports/ are tracked)
+reports/*.parquet
+reports/tti_runs.csv
+reports/timeline_runs.csv
+reports/figures/*.npz
